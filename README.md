@@ -1,67 +1,85 @@
+
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Responsive Product Grid</title>
+    <title>E-commerce Navbar</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
         body {
             font-family: Arial;
             background-color: lightgray;
-            margin: 0;
-            padding: 20px;
         }
 
-        h1 {
-            text-align: center;
-            color: darkblue;
-        }
-
-        .container {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
-        }
-
-        .product {
-            background-color: white;
-            padding: 20px;
-            text-align: center;
-            border: 1px solid gray;
-            border-radius: 10px;
-        }
-
-        .product img {
-            width: 100%;
-            height: 150px;
-        }
-
-        .product h2 {
-            color: darkblue;
-        }
-
-        .product p {
-            color: green;
-        }
-
-        button {
-            background-color: blue;
+        /* Navbar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: navy;
+            padding: 15px 30px;
             color: white;
-            padding: 10px 20px;
-            border: none;
-            cursor: pointer;
         }
 
-        /* Tablet View */
-        @media (max-width: 768px) {
-            .container {
-                grid-template-columns: repeat(2, 1fr);
-            }
+        /* Logo */
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        /* Navigation Links */
+        .nav-links {
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 17px;
+        }
+
+        .nav-links a:hover {
+            color: yellow;
+        }
+
+        /* Search Box */
+        .search input {
+            padding: 8px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        .search button {
+            padding: 8px 12px;
+            background-color: orange;
+            border: none;
+            border-radius: 5px;
         }
 
         /* Mobile View */
-        @media (max-width: 480px) {
-            .container {
-                grid-template-columns: 1fr;
+        @media (max-width: 600px) {
+
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-links {
+                flex-direction: column;
+                text-align: center;
+                gap: 12px;
+            }
+
+            .search input {
+                width: 150px;
             }
         }
 
@@ -70,53 +88,32 @@
 
 <body>
 
-    <h1>Our Products</h1>
+    <nav class="navbar">
 
-    <div class="container">
+        <div class="logo">MyShop</div>
 
-        <div class="product">
-            <img src="https://via.placeholder.com/200" alt="Laptop">
-            <h2>Laptop</h2>
-            <p>Price: ₹45,000</p>
-            <button>Buy Now</button>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="#">Cart</a>
         </div>
 
-        <div class="product">
-            <img src="https://via.placeholder.com/200" alt="Mobile">
-            <h2>Mobile</h2>
-            <p>Price: ₹15,000</p>
-            <button>Buy Now</button>
+        <div class="search">
+            <input type="text" placeholder="Search products">
+            <button>Search</button>
         </div>
 
-        <div class="product">
-            <img src="https://via.placeholder.com/200" alt="Headphones">
-            <h2>Headphones</h2>
-            <p>Price: ₹2,000</p>
-            <button>Buy Now</button>
-        </div>
+    </nav>
 
-        <div class="product">
-            <img src="https://via.placeholder.com/200" alt="Smart Watch">
-            <h2>Smart Watch</h2>
-            <p>Price: ₹3,000</p>
-            <button>Buy Now</button>
-        </div>
+    <h1 style="text-align:center; margin-top:50px;">
+        Welcome to MyShop
+    </h1>
 
-        <div class="product">
-            <img src="https://via.placeholder.com/200" alt="Camera">
-            <h2>Camera</h2>
-            <p>Price: ₹25,000</p>
-            <button>Buy Now</button>
-        </div>
-
-        <div class="product">
-            <img src="https://via.placeholder.com/200" alt="Speaker">
-            <h2>Speaker</h2>
-            <p>Price: ₹1,500</p>
-            <button>Buy Now</button>
-        </div>
-
-    </div>
+    <p style="text-align:center; margin-top:15px;">
+        Your Online Shopping Destination
+    </p>
 
 </body>
 </html>
