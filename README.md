@@ -1,61 +1,56 @@
-# WOW_0185-
+
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Student Registration Form</title>
+    <title>Hotel Room Booking Form</title>
 </head>
 <body>
 
-    <h1>Student Registration Form</h1>
+    <h1>Hotel Room Booking Form</h1>
 
-    <form action="#" method="post">
+    <form>
 
         <label>Full Name:</label>
-        <input type="text" name="name"
-        placeholder="Enter your full name" required>
+        <input type="text" placeholder="Enter your name" required>
         <br><br>
 
-        <label>Email Address:</label>
-        <input type="email" name="email"
-        placeholder="Enter your email" required>
+        <label>Email:</label>
+        <input type="email" placeholder="Enter your email" required>
         <br><br>
 
-        <label>Password:</label>
-        <input type="password" name="password"
-        placeholder="Enter your password" required>
+        <label>Phone Number:</label>
+        <input type="tel" placeholder="Enter phone number">
         <br><br>
 
-        <label>Mobile Number:</label>
-        <input type="tel" name="mobile"
-        placeholder="Enter mobile number" required>
+        <label>Check-in Date:</label>
+        <input type="date">
         <br><br>
 
-        <label>Date of Birth:</label>
-        <input type="date" name="dob" required>
+        <label>Check-out Date:</label>
+        <input type="date">
         <br><br>
 
-        <label>Gender:</label>
-        <input type="radio" name="gender" value="Male" required> Male
-        <input type="radio" name="gender" value="Female"> Female
+        <label>Number of Guests:</label>
+        <input type="number" min="1" max="10">
         <br><br>
 
-        <label>Course:</label>
-        <select name="course" required>
-            <option value="">Select Course</option>
-            <option>B.Tech</option>
-            <option>BCA</option>
-            <option>BBA</option>
-            <option>MCA</option>
+        <label>Room Type:</label>
+        <select>
+            <option>Select Room</option>
+            <option>Single Room</option>
+            <option>Double Room</option>
+            <option>Deluxe Room</option>
+            <option>Suite Room</option>
         </select>
         <br><br>
 
-        <label>Address:</label>
+        <label>Special Requests:</label>
         <br>
-        <textarea name="address" rows="4" cols="30"
-        placeholder="Enter your address"></textarea>
+        <textarea rows="4" cols="30"
+        placeholder="Enter your requests"></textarea>
         <br><br>
 
-        <button type="submit">Register</button>
+        <button type="submit">Book Now</button>
         <button type="reset">Reset</button>
 
     </form>
