@@ -1,70 +1,96 @@
-
 <!DOCTYPE html>
 <html>
 <head>
-    <title>E-commerce Product Page</title>
+    <title>Navigation Menu</title>
 
     <style>
         body {
-            background-color: lightgray;
             font-family: Arial;
-            margin: 20px;
-        }
-
-        .product {
-            background-color: white;
-            width: 350px;
-            height: 450px;
-            margin: auto;
-            padding: 20px;
-            border: 2px solid black;
-            text-align: center;
+            margin: 0;
+            background-color: lightgray;
         }
 
         h1 {
+            text-align: center;
             color: darkblue;
-            font-size: 28px;
         }
 
-        h2 {
-            color: green;
-        }
-
-        p {
-            color: gray;
-            font-size: 16px;
-        }
-
-        button {
-            background-color: blue;
+        /* Block Element */
+        .header {
+            background-color: navy;
             color: white;
-            padding: 12px;
-            border: none;
-            width: 150px;
-            cursor: pointer;
+            padding: 15px;
+            text-align: center;
+            display: block;
         }
+
+        /* Navigation Menu */
+        .navbar {
+            background-color: black;
+            padding: 15px;
+        }
+
+        /* Inline Element */
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            display: inline;
+        }
+
+        /* Inline-block Element */
+        .box {
+            display: inline-block;
+            background-color: skyblue;
+            padding: 20px;
+            margin: 10px;
+            width: 120px;
+            text-align: center;
+        }
+
+        /* Float Property */
+        .left {
+            float: left;
+        }
+
+        .right {
+            float: right;
+        }
+
+        /* Clear Property */
+        .clear {
+            clear: both;
+        }
+
     </style>
 </head>
 
 <body>
 
-    <div class="product">
-
-        <h1>Online Shopping</h1>
-
-        <img src="https://via.placeholder.com/200"
-        width="200" height="180" alt="Product Image">
-
-        <h2>Smart Watch</h2>
-
-        <p>Latest Smart Watch with modern features.</p>
-
-        <h2>Price: ₹1999</h2>
-
-        <button>Buy Now</button>
-
+    <div class="header">
+        <h1>My Website</h1>
     </div>
+
+    <div class="navbar">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <h1>Welcome to My Website</h1>
+
+    <div class="box left">
+        Left Box
+    </div>
+
+    <div class="box right">
+        Right Box
+    </div>
+
+    <div class="clear"></div>
+
+    <h2 style="text-align:center;">Thank You for Visiting!</h2>
 
 </body>
 </html>
-        
