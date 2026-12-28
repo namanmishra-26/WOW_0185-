@@ -1,65 +1,56 @@
-<!DOCTYPE html>
+ 
+    <!DOCTYPE html>
 <html>
 <head>
-    <title>Navigation Menu</title>
+    <title>Student Profile Card</title>
 
     <style>
         body {
+            background-color: lightblue;
             font-family: Arial;
             margin: 0;
-            background-color: lightgray;
+            height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
         }
 
-        h1 {
+        .card {
+            background-color: white;
+            width: 300px;
+            padding: 25px;
+            border-radius: 15px;
             text-align: center;
+            box-shadow: 0 0 10px gray;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+        }
+
+        h2 {
             color: darkblue;
         }
 
-        /* Block Element */
-        .header {
-            background-color: navy;
+        p {
+            color: gray;
+            font-size: 16px;
+        }
+
+        button {
+            background-color: blue;
             color: white;
-            padding: 15px;
-            text-align: center;
-            display: block;
-        }
-
-        /* Navigation Menu */
-        .navbar {
-            background-color: black;
-            padding: 15px;
-        }
-
-        /* Inline Element */
-        .navbar a {
-            color: white;
-            text-decoration: none;
-            margin: 15px;
-            display: inline;
-        }
-
-        /* Inline-block Element */
-        .box {
-            display: inline-block;
-            background-color: skyblue;
-            padding: 20px;
-            margin: 10px;
-            width: 120px;
-            text-align: center;
-        }
-
-        /* Float Property */
-        .left {
-            float: left;
-        }
-
-        .right {
-            float: right;
-        }
-
-        /* Clear Property */
-        .clear {
-            clear: both;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
         }
 
     </style>
@@ -67,30 +58,22 @@
 
 <body>
 
-    <div class="header">
-        <h1>My Website</h1>
+    <div class="card">
+
+        <img src="https://via.placeholder.com/100"
+        alt="Student Profile">
+
+        <h2>Rahul Sharma</h2>
+
+        <p>Student of B.Tech CSE</p>
+
+        <p>Roll No: 101</p>
+
+        <p>Email: rahul@gmail.com</p>
+
+        <button>View Profile</button>
+
     </div>
-
-    <div class="navbar">
-        <a href="#">Home</a>
-        <a href="#">About</a>
-        <a href="#">Services</a>
-        <a href="#">Contact</a>
-    </div>
-
-    <h1>Welcome to My Website</h1>
-
-    <div class="box left">
-        Left Box
-    </div>
-
-    <div class="box right">
-        Right Box
-    </div>
-
-    <div class="clear"></div>
-
-    <h2 style="text-align:center;">Thank You for Visiting!</h2>
 
 </body>
 </html>
