@@ -1,48 +1,46 @@
- 
-    <!DOCTYPE html>
+<!DOCTYPE html>
 <html>
 <head>
-    <title>Student Profile Card</title>
+    <title>Responsive Product Grid</title>
 
     <style>
         body {
-            background-color: lightblue;
             font-family: Arial;
+            background-color: lightgray;
             margin: 0;
-            height: 100vh;
-
-            display: flex;
-            justify-content: center;
-            align-items: center;
+            padding: 20px;
         }
 
-        .card {
-            background-color: white;
-            width: 300px;
-            padding: 25px;
-            border-radius: 15px;
+        h1 {
             text-align: center;
-            box-shadow: 0 0 10px gray;
-
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-        }
-
-        img {
-            width: 100px;
-            height: 100px;
-            border-radius: 50%;
-        }
-
-        h2 {
             color: darkblue;
         }
 
-        p {
-            color: gray;
-            font-size: 16px;
+        .container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .product {
+            background-color: white;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid gray;
+            border-radius: 10px;
+        }
+
+        .product img {
+            width: 100%;
+            height: 150px;
+        }
+
+        .product h2 {
+            color: darkblue;
+        }
+
+        .product p {
+            color: green;
         }
 
         button {
@@ -50,7 +48,21 @@
             color: white;
             padding: 10px 20px;
             border: none;
-            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Tablet View */
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* Mobile View */
+        @media (max-width: 480px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
         }
 
     </style>
@@ -58,20 +70,51 @@
 
 <body>
 
-    <div class="card">
+    <h1>Our Products</h1>
 
-        <img src="https://via.placeholder.com/100"
-        alt="Student Profile">
+    <div class="container">
 
-        <h2>Rahul Sharma</h2>
+        <div class="product">
+            <img src="https://via.placeholder.com/200" alt="Laptop">
+            <h2>Laptop</h2>
+            <p>Price: ₹45,000</p>
+            <button>Buy Now</button>
+        </div>
 
-        <p>Student of B.Tech CSE</p>
+        <div class="product">
+            <img src="https://via.placeholder.com/200" alt="Mobile">
+            <h2>Mobile</h2>
+            <p>Price: ₹15,000</p>
+            <button>Buy Now</button>
+        </div>
 
-        <p>Roll No: 101</p>
+        <div class="product">
+            <img src="https://via.placeholder.com/200" alt="Headphones">
+            <h2>Headphones</h2>
+            <p>Price: ₹2,000</p>
+            <button>Buy Now</button>
+        </div>
 
-        <p>Email: rahul@gmail.com</p>
+        <div class="product">
+            <img src="https://via.placeholder.com/200" alt="Smart Watch">
+            <h2>Smart Watch</h2>
+            <p>Price: ₹3,000</p>
+            <button>Buy Now</button>
+        </div>
 
-        <button>View Profile</button>
+        <div class="product">
+            <img src="https://via.placeholder.com/200" alt="Camera">
+            <h2>Camera</h2>
+            <p>Price: ₹25,000</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="https://via.placeholder.com/200" alt="Speaker">
+            <h2>Speaker</h2>
+            <p>Price: ₹1,500</p>
+            <button>Buy Now</button>
+        </div>
 
     </div>
 
