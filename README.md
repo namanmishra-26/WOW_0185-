@@ -2,58 +2,69 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Hotel Room Booking Form</title>
+    <title>E-commerce Product Page</title>
+
+    <style>
+        body {
+            background-color: lightgray;
+            font-family: Arial;
+            margin: 20px;
+        }
+
+        .product {
+            background-color: white;
+            width: 350px;
+            height: 450px;
+            margin: auto;
+            padding: 20px;
+            border: 2px solid black;
+            text-align: center;
+        }
+
+        h1 {
+            color: darkblue;
+            font-size: 28px;
+        }
+
+        h2 {
+            color: green;
+        }
+
+        p {
+            color: gray;
+            font-size: 16px;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 12px;
+            border: none;
+            width: 150px;
+            cursor: pointer;
+        }
+    </style>
 </head>
+
 <body>
 
-    <h1>Hotel Room Booking Form</h1>
+    <div class="product">
 
-    <form>
+        <h1>Online Shopping</h1>
 
-        <label>Full Name:</label>
-        <input type="text" placeholder="Enter your name" required>
-        <br><br>
+        <img src="https://via.placeholder.com/200"
+        width="200" height="180" alt="Product Image">
 
-        <label>Email:</label>
-        <input type="email" placeholder="Enter your email" required>
-        <br><br>
+        <h2>Smart Watch</h2>
 
-        <label>Phone Number:</label>
-        <input type="tel" placeholder="Enter phone number">
-        <br><br>
+        <p>Latest Smart Watch with modern features.</p>
 
-        <label>Check-in Date:</label>
-        <input type="date">
-        <br><br>
+        <h2>Price: ₹1999</h2>
 
-        <label>Check-out Date:</label>
-        <input type="date">
-        <br><br>
+        <button>Buy Now</button>
 
-        <label>Number of Guests:</label>
-        <input type="number" min="1" max="10">
-        <br><br>
-
-        <label>Room Type:</label>
-        <select>
-            <option>Select Room</option>
-            <option>Single Room</option>
-            <option>Double Room</option>
-            <option>Deluxe Room</option>
-            <option>Suite Room</option>
-        </select>
-        <br><br>
-
-        <label>Special Requests:</label>
-        <br>
-        <textarea rows="4" cols="30"
-        placeholder="Enter your requests"></textarea>
-        <br><br>
-
-        <button type="submit">Book Now</button>
-        <button type="reset">Reset</button>
-
-    </form>
+    </div>
 
 </body>
 </html>
+        
